@@ -50,7 +50,17 @@
 
 ---
 
-## 3. Supported Media Formats
+## 3. Automatic In-App Updates (`v1.0.2+`)
+
+1. **Startup Check:** On launch, Lens Pro asynchronously queries the latest release from `Bas1cVisuals/lens-pro-releases` (failing silently if offline).
+2. **Settings Control:** Open **Settings → Updates & About** to toggle **Auto-Check** on startup or click **Check for Updates** manually.
+3. **Verified Upgrade Flow:** When a newer release is available, Lens Pro displays the version details and release notes. Confirming **Update Now** downloads `LensPro-vX.X.X-Setup.exe` into `%TEMP%`, verifies its SHA-256 checksum, launches the silent installer (`/SILENT /CLOSEAPPLICATIONS /RESTARTAPPLICATIONS`), and exits the active instance.
+
+*(Note: Releases `v1.0.0` and `v1.0.1` do not contain the updater module; upgrade to `v1.0.2` once via the installer to receive automatic updates for future releases.)*
+
+---
+
+## 4. Supported Media Formats
 
 Lens Pro classifies files into three offline tiers so media always opens safely and fast:
 
