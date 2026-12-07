@@ -1,50 +1,50 @@
 # Lens Pro
 
-**By BAS1C VISUALS** — **Lens Pro** is a fast, 100% offline Windows media player, photo/RAW/vector/HDR viewer, library organizer, and File Explorer quick-preview utility. All video, audio, image, and metadata engines are built directly into the app with zero external codecs or cloud dependencies required.
+**By BAS1C VISUALS** — **Lens Pro** is a self-contained, 100% offline Windows media player, photo/RAW/vector/HDR viewer, library organizer, and File Explorer quick-preview utility.
+
+All decoding, thumbnailing, video/audio playback, and metadata extraction run natively inside the app—with zero external codecs, Windows Media Foundation, or internet access required.
 
 ---
 
-## Download & Install
+## Core Features
 
-1. Download **`LensPro-v1.0.1-Setup.exe`** from the **[Latest Release](https://github.com/Bas1cVisuals/lens-pro-releases/releases/latest)**.
-2. Run the installer (`%LOCALAPPDATA%\Programs\LensPro` — no administrator privileges required).
-3. Optional installer checkboxes:
-   - **Desktop Shortcut**
-   - **Explorer Right-Click Integration** (*"Quick Preview with Lens Pro"*)
-   - **Background Explorer Peek (`--background`) [Beta]** — optional experimental tray service that lets you press `Space` or `Ctrl+Space` on files in File Explorer to open an instant frameless Peek popup.
-
-> **Windows SmartScreen Note:** If Windows shows *"Windows protected your PC"* on first launch because the installer is not EV code-signed yet, click **More info → Run anyway** (verify the SHA-256 hash on the Release page).
+- **Hardware-Accelerated Video & Audio Playback:** Smooth D3D11 rendering with automatic HDR-to-SDR (`BT.2390`) tone-mapping, stylized `.ass`/`.ssa` & `.srt` subtitle rendering, frame-by-frame stepping, playback speed (`0.25x–4.0x`), A–B looping, multi-track audio/subtitle switching, and cover-art + PCM waveform audio playback.
+- **Instant Explorer Quick Preview & `--background` Daemon (Beta):** Open any video, audio track, photo, RAW, SVG, or GIF instantaneously in a compact preview popup from Windows File Explorer—then click **Open in Lens Pro** whenever you want the full workspace.
+- **Smart Offline Thumbnailing & Hover Scrubbing:** Samples non-black video keyframes (`10%`, `25%`, `45%`), extracts embedded audio/video cover art, and lets you scrub videos directly on grid cards after hovering for >250 ms.
+- **GPU Image Viewer & Live Adjustments:** High-DPI zoom (`10%–1600%`), pixel grid inspection (`>=400%`), real-time Exposure, Contrast, Saturation, Gamma, and Temperature controls, live RGB histogram, 2-Up side-by-side comparison, and visual duplicate detection.
+- **Universal Offline Support:** Handles standard video/audio/images plus Camera RAW (`.dng`, `.cr3`, `.nef`, `.arw`, `.raf`, etc.), Vector (`.svg`, `.svgz`), layered PSD/PSB, multi-page TIFF, and HDR (`.exr`, `.hdr`, `.pfm`).
 
 ---
 
-## Key Features
+## Documentation
 
-- **Hardware-Accelerated Video & Audio Playback:** Smooth D3D11 playback with automatic HDR-to-SDR (`BT.2390`) tone-mapping, `.ass`/`.ssa`/`.srt` subtitle rendering, frame-by-frame stepping (`.` / `,`), `0.25x–4.0x` playback speed, A–B looping, multi-track audio/subtitle switching, and cover-art + PCM waveform audio playback.
-- **Explorer Quick Preview & Background Peek [Beta] (`--background`):** Preview videos, music, photos, RAWs, SVGs, and GIFs instantaneously via Explorer right-click *"Quick Preview with Lens Pro"* / *"Open with"* (or via the optional Beta `--background` tray daemon)—then click **Open in Lens Pro** whenever you want editing adjustments, side-by-side comparison, or gallery tools.
-- **Smart Offline Thumbnailing & Scrubbing:** Extracts smart non-black video thumbnails, cover art, and PCM waveforms into a local cache without touching Windows Explorer thumbnail caches, with hover-scrubbing right on grid cards.
-- **GPU Photo Viewer & Live Adjustments:** High-DPI zoom (`10%–1600%`), pixel grid inspection, real-time Exposure / Contrast / Saturation / Gamma / Temperature tuning, RGB histogram, 2-Up Compare, and duplicate finder.
+- **[Usage Guide](docs/usage.md)** — File Explorer quick-preview (`--background` Beta daemon & context menu), full-window viewer workflows, and complete supported media formats.
+- **[Keyboard Shortcuts & Mouse Controls](docs/shortcuts.md)** — Full shortcut tables for preview overlays, full-window mode, playback controls, and mouse actions.
 
 ---
 
-## Supported Formats
+## Installation
 
-| Category | Supported Formats |
-| :--- | :--- |
-| **Video** | `.mp4`, `.m4v`, `.mkv`, `.webm`, `.mov`, `.avi`, `.wmv`, `.flv`, `.f4v`, `.3gp`, `.3g2`, `.ogv`, `.ts`, `.mts`, `.m2ts`, `.vob`, `.mpg`, `.mpeg`, `.mxf`, `.divx`, `.rmvb`, `.asf`, `.braw`, `.r3d` |
-| **Audio** | `.flac`, `.mp3`, `.m4a`, `.aac`, `.ogg`, `.opus`, `.wav`, `.wma`, `.aiff`, `.alac`, `.ape`, `.wv`, `.mka`, `.ac3`, `.dts`, `.mid`, `.midi` |
-| **Images** | `.jpg`, `.jpeg`, `.png`, `.webp`, `.avif`, `.heic`, `.heif`, `.jxl`, `.tiff`, `.tif`, `.bmp`, `.ico`, `.tga`, `.jp2`, `.dds` |
-| **Animated** | `.gif`, `.apng`, `.gifv` |
-| **Camera RAW** | `.dng`, `.cr2`, `.cr3`, `.crw`, `.nef`, `.nrw`, `.arw`, `.srf`, `.sr2`, `.raf`, `.rw2`, `.orf`, `.pef`, `.dcr`, `.3fr`, `.srw`, `.x3f`, `.iiq` |
-| **Vector, Design & HDR** | `.svg`, `.svgz`, `.psd`, `.psb`, `.exr`, `.hdr`, `.pfm`, `.dpx` |
+1. Go to the **[GitHub Releases](https://github.com/Bas1cVisuals/lens-pro-releases/releases/latest)** page and download the Windows installer:
+   - Latest bug-fix release: **`LensPro-v1.0.1-Setup.exe`** (`v1.0.1`)
+   - Initial release (`v1.0.0`): `LensPro-v1.0.0-Setup.exe`
+2. Double-click the downloaded installer and follow the setup wizard (installs per-user to `%LOCALAPPDATA%\Programs\LensPro` with no administrator prompt required).
+3. Select optional setup tasks:
+   - **Create a Desktop shortcut**
+   - **Add *"Quick Preview with Lens Pro"* to Explorer right-click menu** (recommended)
+   - **Register Explorer Peek [Beta] (`--background`) daemon to start with Windows** (optional experimental background tray hotkey)
+4. Launch **Lens Pro** from the Start Menu or Desktop shortcut, or right-click any media file in File Explorer to preview it immediately.
+
+> **Windows SmartScreen Note:** Because the installer is currently unsigned, Windows may display *"Windows protected your PC"* on first launch. Click **More info → Run anyway** after verifying the installer's **SHA-256** checksum posted on the release page.
 
 ---
 
 ## System Requirements
 
-- **OS:** Windows 10 (version 1809 / build 17763 or later) or Windows 11 (**64-bit x64**)
-- **RAM:** 4 GB minimum (8 GB+ recommended for 4K HDR video & large RAW libraries)
-- **GPU:** Direct3D 11 capable GPU recommended (automatic CPU software fallback included)
-- **Dependencies:** None — 100% self-contained installer
+- **Operating System:** Windows 10 (1809 / Build 17763 or later) or Windows 11 (**64-bit x64**)
+- **Memory:** 4 GB RAM minimum (8 GB+ recommended for 4K HDR playback and large RAW folders)
+- **Graphics:** Direct3D 11 compatible GPU recommended (automatic CPU software fallback included)
+- **Runtime Dependencies:** None — 100% self-contained
 
 ---
 
