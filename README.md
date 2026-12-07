@@ -6,12 +6,12 @@
 
 ## Download & Install
 
-1. Download **`LensPro-v1.0.0-Setup.exe`** from the **[Latest Release](https://github.com/Bas1cVisuals/lens-pro-releases/releases/latest)**.
+1. Download **`LensPro-v1.0.1-Setup.exe`** from the **[Latest Release](https://github.com/Bas1cVisuals/lens-pro-releases/releases/latest)**.
 2. Run the installer (`%LOCALAPPDATA%\Programs\LensPro` — no administrator privileges required).
 3. Optional installer checkboxes:
    - **Desktop Shortcut**
    - **Explorer Right-Click Integration** (*"Quick Preview with Lens Pro"*)
-   - **Background Explorer Peek (`--background`)** — starts silently in the system tray so pressing `Space` or `Ctrl+Space` on any file in File Explorer opens an instant frameless Peek popup.
+   - **Background Explorer Peek (`--background`) [Beta]** — optional experimental tray service that lets you press `Space` or `Ctrl+Space` on files in File Explorer to open an instant frameless Peek popup.
 
 > **Windows SmartScreen Note:** If Windows shows *"Windows protected your PC"* on first launch because the installer is not EV code-signed yet, click **More info → Run anyway** (verify the SHA-256 hash on the Release page).
 
@@ -20,7 +20,7 @@
 ## Key Features
 
 - **Hardware-Accelerated Video & Audio Playback:** Smooth D3D11 playback with automatic HDR-to-SDR (`BT.2390`) tone-mapping, `.ass`/`.ssa`/`.srt` subtitle rendering, frame-by-frame stepping (`.` / `,`), `0.25x–4.0x` playback speed, A–B looping, multi-track audio/subtitle switching, and cover-art + PCM waveform audio playback.
-- **Explorer Quick Preview & Background Peek (`--background`):** Preview videos, music, photos, RAWs, SVGs, and GIFs instantaneously from File Explorer without loading the full library—then click **Open in Lens Pro** whenever you want editing adjustments, side-by-side comparison, or gallery tools.
+- **Explorer Quick Preview & Background Peek [Beta] (`--background`):** Preview videos, music, photos, RAWs, SVGs, and GIFs instantaneously via Explorer right-click *"Quick Preview with Lens Pro"* / *"Open with"* (or via the optional Beta `--background` tray daemon)—then click **Open in Lens Pro** whenever you want editing adjustments, side-by-side comparison, or gallery tools.
 - **Smart Offline Thumbnailing & Scrubbing:** Extracts smart non-black video thumbnails, cover art, and PCM waveforms into a local cache without touching Windows Explorer thumbnail caches, with hover-scrubbing right on grid cards.
 - **GPU Photo Viewer & Live Adjustments:** High-DPI zoom (`10%–1600%`), pixel grid inspection, real-time Exposure / Contrast / Saturation / Gamma / Temperature tuning, RGB histogram, 2-Up Compare, and duplicate finder.
 
