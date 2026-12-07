@@ -2,6 +2,8 @@
 
 **By BAS1C VISUALS** — **Lens Pro** is a self-contained, 100% offline Windows media player, photo/RAW/vector/HDR viewer, library organizer, and File Explorer quick-preview utility.
 
+**[Download v1.0.1](https://github.com/Bas1cVisuals/lens-pro-releases/releases/latest)** · **[Usage Guide](docs/usage.md)** · **[Keyboard Shortcuts & Mouse Controls](docs/shortcuts.md)** · **[Installation](#installation)**
+
 All decoding, thumbnailing, video/audio playback, and metadata extraction run natively inside the app—with zero external codecs, Windows Media Foundation, or internet access required.
 
 ---
